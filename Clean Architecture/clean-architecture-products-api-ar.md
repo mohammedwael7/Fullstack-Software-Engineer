@@ -1,8 +1,7 @@
 
-<img width="1536" height="1024" alt="Clean Architecture API Blueprint" src="https://github.com/user-attachments/assets/6292eb76-2e51-401a-9c63-8f4a682c477f" />
-
-
 # Clean Architecture في ASP.NET Core — مثال Products API
+
+<img width="1536" height="1024" alt="Clean Architecture API Blueprint" src="https://github.com/user-attachments/assets/6292eb76-2e51-401a-9c63-8f4a682c477f" />
 
 > [!abstract] الفكرة في سطرين
 > هنقسم مشروع المنتجات لأجزاء، كل جزء له مسؤولية واضحة. والأهم إن اعتماد الكود يبقى ناحية قلب النظام: **Domain**، والتفاصيل الخارجية زي قاعدة البيانات تفضل برّه.
